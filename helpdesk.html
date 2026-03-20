@@ -18,7 +18,7 @@
         <p>
             Check Blackboard for when CWA tutors will be there.
         </p>
-        <form method="post">
+        <form method="post" action="http://mercury.swin.edu.au/it000000/formtest.php">
             <fieldset>
                 <legend>Student Details</legend>
                 <p>
@@ -33,8 +33,62 @@
                 </p>
             </fieldset>
             <fieldset>
-                <legend
+                <legend>Your Unit</legend>
+                <p>
+                    <input type="radio" name="unit" id="COS10011" value="COS10011" required="required">
+                    <label for="COS10011">COS10011</label>
+                    <input type="radio" name="unit" id="COS60004" value="COS60004">
+                    <label for="COS60004">COS60004</label>
+                    <input type="radio" name="unit" id="COS60007" value="COS60007">
+                    <label for="COS60007">COS60007</label>
+                </p>
+                <p>
+                    <label for="tutor">Your Tutor</label>
+                    <select name="tutor" id="tutor">
+                        <option value="" selected>Please Select</option>
+                        <option value="bill">Bill</option>
+                        <option value="anne">Anne</option>
+                        <option value="mary">Mary</option>
+                        <option value="alfie">Alfie</option>
+                    </select>
+                </p>
             </fieldset>
+            <fieldset>
+                <legend>Issue</legend>
+                <p>
+                    <label for="HTML">HTML</label>
+                    <input type="checkbox" name="lang" id="HTML" value="HTML" checked="checked">
+                    <label for="CSS">CSS</label>
+                    <input type="checkbox" name="lang" id="CSS" value="CSS">
+                    <label for="js">JavaScript</label>
+                    <input type="checkbox" name="lang" id="js" value="js">
+                    <label for="PHP">PHP</label>
+                    <input type="checkbox" name="lang" id="PHP" value="PHP">
+                    <label for="SQL">MySQL</label>
+                    <input type="checkbox" name="lang" id="SQL" value="SQL">
+                </p>
+                <p>
+                    Description of Issue
+                </p>
+                <p>
+                    <textarea name="issue" id="issue" placeholder="Write description of your problem here..." rows="4" cols="40"></textarea>
+                </p>
+            </fieldset>
+            <fieldset>
+                <legend>Preferred Date / Time</legend>
+                <p>
+                    <label for="date">Date</label>
+                    <input type="text" name="date" id="date" placeholder="dd/mm/yyyy" pattern="\d{2}/\d{2}/\d{4}">
+                </p>
+                <p>
+                    <label for="time">Time</label>
+                    <input type="text" name="time" id="time" placeholder="00:00" pattern="\d{2}:\d{2}">
+                </p>
+            </fieldset>
+            <p>
+                <input type="submit" value="Book">
+                <input type="reset" value="Reset Form">
+            </p>
         </form>
     </body>
 </html>
