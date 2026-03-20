@@ -2,77 +2,38 @@
 <html lang="en">
     <head>
         <meta charset="UTF-8">
-        <meta name="description" content="Cat Show Registration Page">
-        <meta name="keywords" content="cat, show, registration">
+        <meta name="description" content="Helpdesk registration page">
+        <meta name="keywords" content="helpdesk, registration">
         <meta name="author" content="Flynn Barrett">
         <title>CWA Help Desk Appointment</title>
     </head>
     <body>
-        <h1>Cat Show Registraion Page</h1>
+        <a href="http://www.swin.edu.au" target="_blank">
+            <img src="images/logo.png" alt="swinburne logo" title="click here for the swinburne webpage!">
+        </a>
+        <h1>CWA Help Desk Appointment</h1>
+        <p>
+            The Help Desk is located in ATC620. Open 10:30 to !9:00 Monday to Friday
+        </p>
+        <p>
+            Check Blackboard for when CWA tutors will be there.
+        </p>
         <form method="post">
-            <p>
-                <label for="owner">Owner&apos;s Name</label>
-                <input type="text" name="owner" id="owner" required="required">
-            </p>
-            <p>
-                <label for="email">Email</label>
-                <input type="text" name="email" id="email" required="required">
-            </p>
             <fieldset>
-                <legend>Cat Information Details</legend>
+                <legend>Student Details</legend>
                 <p>
-                    <label for="cat_name">Cat&apos;s Name</label>
-                    <input type="text" name="cat_name" id="cat_name" required="required">
+                    <label for="student_id">Student ID</label>
+                    <input type="text" name="student_id" id="student_id" required="required" pattern="\d{7,10}">
                 </p>
                 <p>
-                    <label for="breed">Breed</label>
-                    <select name="breed" id="breed">
-                        <option value="british">British Shorthair</option>
-                        <option value="burmese">Burmese</option>
-                        <option value="manx">Manx</option>
-                        <option value="ragdoll">Ragdoll</option>
-                        <option value="russian">Russian Blue</option>
-                        <otion value="siamese">Siamese</otion>
-                        <option value="other">Other</option>
-                    </select>
+                    <label for="f_name">Given Name</label>
+                    <input type="text" name="f_name" id="f_name" required="required" pattern="[A-Za-z]+">
+                    <label for="l_name">Family Name</label>
+                    <input type="text" name="l_name" id="l_name" required="required" pattern="[A-Za-z]+">
                 </p>
-                <p>
-                    <label for="dob">Date of Birth</label>
-                    <input type="date" name="dob" id="dob" placeholder="dd-mm-yyyy">
-                </p>
-                <fieldset>
-                    <legend>Sex</legend>
-                    <p>
-                        <label for="male">Male</label>
-                        <input type="radio" name="sex" id="male" value="male">
-                    </p>
-                    <p>
-                        <label for="female">Female</label>
-                        <input type="radio" name="sex" id="female" value="female">
-                    </p>
-                </fieldset>
-                <fieldset>
-                    <legend>Competition Categories</legend>
-                    <p>
-                        Select which categories your would like your cat entered
-                    </p>
-                    <p>
-                        <label for="best">Best of Breed</label>
-                        <input type="checkbox" name="category" id="best" value="best" checked="checked">
-                    </p>
-                    <p>
-                        <label for="cutest">Cutest</label>
-                        <input type="checkbox" name="category" id="cutest" value="cutest">
-                    </p>
-                    <p>
-                        <label for="ugliest">Ugliest</label>
-                        <input type="checkbox" name="category" id="ugliest" value="ugliest">
-                    </p>
-                </fieldset>
-                <p>
-                    <label for="comments">Comments</label>
-                    <textarea name="comments" id="comments"></textarea>
-                </p>
+            </fieldset>
+            <fieldset>
+                <legend
             </fieldset>
         </form>
     </body>
